@@ -1,5 +1,6 @@
 What is Openhack?
 
+ 
 
 How do you make your openhack-project?
 
