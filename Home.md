@@ -9,13 +9,11 @@ The goal is to get a collection of fully functional , customizable apps working 
 
 #### What is OpenAppHack Project?
 
-
-An **OpenAppHack Project** is a repository forked from the openapphack-vm repository.
+An **OpenAppHack Project** is a repository forked from the [openapphack-vm](https://github.com/WiproOpenSourcePractice/openapphack-vm) to your github organization or individual namespace.
 
 You need to make use of the openapphack ansible roles and openapphack yoeman generators and build an impressive fully functional opensource application. 
 
-
-Openapphack is also the Top level Repository for all openapphack repositories 
+#### Openapphack repositories 
 
 The others repositories used by the openapphack project are:
 
