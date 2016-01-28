@@ -2,6 +2,8 @@
 
 Openapphack is an attempt to enable end to end automation of Application Development using opensource tools for provisioning , code authoring and scaffolding.
 
+The broader purpose is to provide a simplified path for full stack developers to quickly get started on opensource technologies and experiment freely on opensource applications frameworks.
+
 Openapphack leverages vagrant, ansible and yeoman to do this. 
 
 The goal is to get a collection of fully functional , customizable apps working on the openapphack-vm from a set of plain yaml files. 
