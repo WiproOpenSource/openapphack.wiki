@@ -35,7 +35,7 @@ You can start contributing to this project by starting your own openapphack proj
 You begin by forking an openapphack-vm and follow the instructions mentioned [here](https://github.com/WiproOpenSourcePractice/openapphack-vm/blob/master/README.md)
 
 
-## [Step By Step](Step By Step)
+### [Step By Step](Step By Step)
 
 #### How do you customize your openapphack-project?
 
