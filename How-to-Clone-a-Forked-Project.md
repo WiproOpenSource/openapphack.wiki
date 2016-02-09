@@ -1,0 +1,1 @@
+![gitclone](https://cloud.githubusercontent.com/assets/16644991/12909361/6cb385b4-cf26-11e5-943f-1d2ba74cf42f.gif)
