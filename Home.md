@@ -59,3 +59,13 @@ You will have to submit a pull request to [openapphack repository](https://githu
 Do mention your github repository url and details of  any ansible or yeoman generators you have included to get your openapphack project working.
 
 Please join the community https://groups.google.com/forum/#!forum/openapphack. If you have any questions/suggestions please email to openapphack-queries@googlegroups.com
+
+## License
+
+This project is licensed under the MIT open source license.
+
+## Credits
+
+Still compiling this.. Lot of Folks to thank, very are standing on the shoulders of a lot of excellent programmers and a lot of opensource projects.
+
+here is a [list]() .. 
