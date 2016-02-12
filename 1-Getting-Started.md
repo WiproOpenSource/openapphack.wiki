@@ -2,9 +2,9 @@ Step 1 :  Get started by forking a openapphack-vm repo on github to your namespa
 
 Step 2 :  Clone the repository on the terminal
 
-####### Open the git bash ,and  clone your forked project
+###### Open the git bash ,and  clone your forked project
 
-####### eg :   git clone https://github.com/prathyushr/openapphack-vm.git
+###### eg :   git clone https://github.com/prathyushr/openapphack-vm.git
 
 Step 3: Execute vagrant up /vagrant provision till you get the shellinabox working.  ( This will change when we have the CLI all command will be app up, app provision etc ) 
 
