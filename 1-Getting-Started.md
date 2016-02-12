@@ -8,6 +8,10 @@ Step 2 :  Clone the repository on the terminal
 
 Step 3: Execute vagrant up /vagrant provision till you get the shellinabox working.  ( This will change when we have the CLI all command will be app up, app provision etc ) 
 
+vagrant up
+
+vagrant provision
+
 Step 4:  Make changes using atom or editor of your choice to yml files  ( Show eg. Of changing ansible roles , adding new generators) 
 
 ( This step is what will change for each VM )
