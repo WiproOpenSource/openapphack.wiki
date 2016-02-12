@@ -8,7 +8,7 @@ Step 2 :  Clone the repository on the terminal
 
  For Ubuntu hosts just run the  git clone command from  your preferred path 
 
-###### eg :   git clone https://github.com/prathyushr/openapphack-vm.git
+Eg :   git clone https://github.com/prathyushr/openapphack-vm.git
 ```
 
 Step 3: Execute vagrant up /vagrant provision till you get the shellinabox working.  ( This will change when we have the CLI all command will be app up, app provision etc ) 
