@@ -14,6 +14,9 @@ Eg :   git clone https://github.com/prathyushr/openapphack-vm.git
 Step 3: Execute vagrant up /vagrant provision till you get the shellinabox working.  ( This will change when we have the CLI all command will be app up, app provision etc ) 
 
 ```sh
+
+Once cloned  get into the project directory ie, openapphack-vm  then run the execute
+
 vagrant up
 
 vagrant provision
