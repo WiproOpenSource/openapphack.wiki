@@ -15,7 +15,7 @@ Step 3: Execute vagrant up /vagrant provision till you get the shellinabox worki
 
 ```sh
 
-Once cloned  get into the project directory ie, openapphack-vm  then run the execute
+Once cloned  get into the project directory ie, openapphack-vm  then run,
 
 vagrant up
 
