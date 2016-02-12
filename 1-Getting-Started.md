@@ -2,7 +2,7 @@ Step 1 :  Get started by forking a openapphack-vm repo on github to your namespa
 
 Step 2 :  Clone the repository on the terminal
 
- Open the git bash if you are using windows host ,and  clone your forked project 
+ Open the git bash as Administrator if you are using windows host ,and  clone your forked project 
 
  For Ubuntu hosts just run the  git clone command from  your preferred path 
 
