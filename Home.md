@@ -1,12 +1,18 @@
 # OpenAppHack
 
-Openapphack is an attempt to enable end to end automation of Application Development using opensource tools for provisioning , code authoring and scaffolding.
+Openapphack is an opensource application aggregrator.
 
-The broader purpose is to provide a simplified path for full stack developers to quickly get started on opensource technologies and experiment freely on opensource applications frameworks.
+Openapphack and its subprojects help aggregates ,validate and tests github repositories that derived from openapphack-vm, openapphack-cluster, openapphack-pi-vm, openapphack-pi-cluster repositories
 
-Openapphack leverages vagrant, ansible and yeoman to do this. 
+Openapphack also enables end to end automation of application deployment which can be leveraged for prototyping and distributed deployment of opensource applications .
 
-The goal is to get a collection of fully functional , customizable apps working on the openapphack-vm from a set of plain yaml files. 
+Openapphack uses opensource tools for provisioning , code authoring and scaffolding.
+
+Openapphack-vms/clusters leverages vagrant, ansible ,yeoman,virtualbox and docker for automation.
+
+The goal is to get a collection of fully functional , customizable apps working on the openapphack-vm from a set of plain yaml files.
+
+The broader purpose is to provide a simplified path for full stack developers to quickly get started on opensource technologies and experiment freely on opensource applications
 
 
 #### What is OpenAppHack Project?
